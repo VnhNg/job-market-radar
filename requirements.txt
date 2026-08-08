@@ -8,5 +8,5 @@ PyYAML==6.0.3
 streamlit==1.56.0
 langgraph==1.0.8
 langgraph-checkpoint==4.0.0
-langgraph-checkpoint-sqlite==3.0.3
+langgraph-checkpoint-sqlite==3.1.1
 langchain-core==1.2.13
